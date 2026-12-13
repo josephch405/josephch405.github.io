@@ -12,6 +12,18 @@ h1 {
   font-size: 3rem;
 }
 
+.name {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+}
+
 h2 {
   margin-top: 2.5rem;
   font-weight: 400;
